@@ -2,7 +2,7 @@
 
 グッドデザイン賞（1980〜2026年の大賞全47年分＋金賞・ロングライフデザイン賞）および、それに準じる国内外の主要デザイン賞（**Red Dot Design Award**・**iF DESIGN AWARD**・**IDEA賞**・**毎日デザイン賞**）の受賞作品を**年毎**にまとめて紹介するデジタル展示アーカイブサイトです。
 
-- **公開URL（GitHub Pages）**: https://pg-darksan.github.io/design-award-archive/
+- **公開URL（GitHub Pages）**: https://design-award-archive.hisator-notebook.com/
 
 ## 主な機能
 
