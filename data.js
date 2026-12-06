@@ -274,25 +274,6 @@ window.DESIGN_ARCHIVE_DATA = (function () {
       tags: ["医療CT", "人間中心設計", "iF金賞"]
     },
     {
-      id: "reddot-2026-klv",
-      code: "RD-2026-01",
-      year: 2026,
-      award: "reddot",
-      rank: "Red Dot: Best of the Best 2026",
-      isGrand: true,
-      category: "architecture",
-      title: "K.L.V（Kinetic Light Vision）",
-      creator: "株式会社ルーセントデザイン（LUCENT）",
-      designer: "松尾高弘",
-      country: "日本",
-      summary: "大阪・関西万博で披露された、光学技術と緻密なキネティック制御で空間に光の建築を描くインスタレーション",
-      innovation: "光の屈折・反射と繊細な機械運動を高精度に同期させ、装置の存在感を消しつつ、空間そのものが呼吸するような光の現象を具現化した",
-      evaluation: "Red Dot Design Award 2026で最上位の『Best of the Best』を受賞。日本の繊細な美意識とエンジニアリングが結びついた体験デザインとして国際審査員に評価された",
-      context: "2025年大阪・関西万博で生まれた空間・体験表現が、翌2026年の国際デザイン賞でも評価される流れを象徴する",
-      note: "松尾高弘は、光の現象を扱うアートと商業空間デザインを横断するライトアーティストとして国内外で活動している",
-      tags: ["光と空間", "キネティック", "Red Dot最高賞"]
-    },
-    {
       id: "gda-2026-lawson",
       code: "GDA-2026-02",
       year: 2026,
