@@ -995,16 +995,16 @@
     document.getElementById("quiz-final-score").textContent = `${score} / ${total}`;
 
     let rank = "ギャラリー探訪者";
-    let comment = "年別アーカイブを巡りながら、各時代の名作デザインと審査の視点をさらに味わってみましょう。";
+    let comment = "年別アーカイブで各時代の名作と審査の視点を確認";
     if (score === total) {
       rank = "デザイン美術館 館長級";
-      comment = "全問正解！グッドデザイン賞から世界三大デザイン賞まで知り尽くす卓越した審美眼です。";
+      comment = "全問正解。グッドデザイン賞から世界三大デザイン賞まで把握している";
     } else if (score >= 6) {
       rank = "主任キュレーター";
-      comment = "素晴らしい成績です。時代を動かしたプロダクトや建築の背景まで深く理解されています。";
+      comment = "高得点。時代を動かしたプロダクトや建築の背景まで理解している";
     } else if (score >= 4) {
       rank = "デザイン愛好家";
-      comment = "確かな基礎知識をお持ちです。1980年代の名機や最新2026年受賞作もぜひチェックしてみてください。";
+      comment = "基礎知識は十分。1980年代の名機や2026年受賞作も確認";
     }
 
     document.getElementById("quiz-rank-label").textContent = rank;
