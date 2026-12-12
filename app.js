@@ -1041,12 +1041,49 @@
   }
 
   /* ------------------------------------------------------------------------
+     Explainer Video Chapter Controls
+     ------------------------------------------------------------------------ */
+  function initExplainerVideo() {
+    const video = document.getElementById("explainer-video-player");
+    const chapterBtns = Array.from(document.querySelectorAll(".video-chapter-btn[data-seek]"));
+    if (!video || !chapterBtns.length) return;
+
+    const starts = chapterBtns.map((btn) => Number(btn.dataset.seek) || 0);
+
+    function syncActiveChapter() {
+      const t = video.currentTime || 0;
+      let activeIdx = 0;
+      for (let i = 0; i < starts.length; i++) {
+        if (t + 0.15 >= starts[i]) activeIdx = i;
+      }
+      chapterBtns.forEach((btn, idx) => {
+        btn.classList.toggle("is-active", idx === activeIdx);
+      });
+    }
+
+    chapterBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const target = Number(btn.dataset.seek) || 0;
+        video.currentTime = target;
+        const p = video.play();
+        if (p && typeof p.catch === "function") p.catch(() => {});
+        syncActiveChapter();
+      });
+    });
+
+    video.addEventListener("timeupdate", syncActiveChapter);
+    video.addEventListener("seeked", syncActiveChapter);
+    syncActiveChapter();
+  }
+
+  /* ------------------------------------------------------------------------
      Bootstrap
      ------------------------------------------------------------------------ */
   function init() {
     initTheme();
     initMobileNav();
     initHeroMetrics();
+    initExplainerVideo();
     renderYearRail();
     initControls();
     renderArchive();
